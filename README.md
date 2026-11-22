@@ -6,7 +6,7 @@
 
 **Backend-Focused Full-Stack Developer**
 
-[Portfolio](https://my-portfolio-smoky-xi-63.vercel.app/) • [GitHub](https://github.com/jahir002201) • [LinkedIn](https://www.linkedin.com/in/jahirul12/) • [Email](mailto:jahir002201@gmail.com)
+[Portfolio](https://my-portfolio-smoky-xi-63.vercel.app/) • [GitHub](https://github.com/jahir002201) • [LinkedIn](https://www.linkedin.com/in/jahirul12/) • [Email](mailto:jahirul002201@gmail.com)
 
 📍 Dhaka, Bangladesh
 
@@ -164,7 +164,7 @@ Professional training in full-stack web development and practical application de
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=vercel)](https://my-portfolio-smoky-xi-63.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/jahir002201)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jahirul12/)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:jahir002201@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:jahirul002201@gmail.com)
 
 </div>
 
